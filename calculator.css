@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body{
+    font-family: arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #eee;
+    height: 100vh;
+  }
+  .card{
+   
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;
+    background-color: white;
+    padding: 20px;
+  }
+  .card h1{
+    margin-bottom: 20px;
+  }
+.card label{
+   
+    margin-bottom: 6px;
+}
+.card input{
+    margin-bottom: 20px;
+    padding: 7px;
+}
+#operation{
+    margin-bottom: 20px;
+    padding: 7px;
+}
+#compute{
+    padding: 7px;
+    margin-bottom: 20px;
+    background-color: yellow;
+}
